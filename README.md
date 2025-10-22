@@ -1,7 +1,3 @@
-This README file is generated based on the analysis and modeling steps performed in the provided Jupyter Notebook.
-
----
-
 # Custom Named Entity Recognition (NER) for Healthcare Data
 
 ## 🚀 Project Overview
